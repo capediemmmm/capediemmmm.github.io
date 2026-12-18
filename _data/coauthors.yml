@@ -1,29 +1,5 @@
-"qing":
-  - firstname: ["Yunpeng"]
-    url: https://arxiv.org/search/cs?searchtype=author&query=Qing,+Y
-
-"chi":
-  - firstname: ["Yixiao"]
-    url: https://arxiv.org/search/cs?searchtype=author&query=Chi,+Y
-
-"chen":
-  - firstname: ["Shuo"]
-    url: https://arxiv.org/search/cs?searchtype=author&query=Chen,+S
-
-"liu":
-  - firstname: ["Shunyu"]
-    url: https://arxiv.org/search/cs?searchtype=author&query=Liu,+S
-  - firstname: ["Litao"]
-    url: https://arxiv.org/search/cs?searchtype=author&query=Liu,+L
-
-"zhou":
-  - firstname: ["Kexuan"]
-    url: https://arxiv.org/search/cs?searchtype=author&query=Zhou,+K
-
-"lin":
-  - firstname: ["Sixu"]
-    url: https://arxiv.org/search/cs?searchtype=author&query=Lin,+S
-
-"zou":
-  - firstname: ["Changqing"]
-    url: https://arxiv.org/search/cs?searchtype=author&query=Zou,+C
+# Co-author links disabled. To link an author, add an entry like:
+# "lastname":
+#   - firstname: ["Firstname"]
+#     url: https://...
+{}
